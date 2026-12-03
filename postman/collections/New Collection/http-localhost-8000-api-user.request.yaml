@@ -1,0 +1,12 @@
+$kind: http-request
+name: http://localhost:8000/api/user
+description: ""
+url: http://localhost:8000/api/user
+method: GET
+headers:
+  Accept: application/json
+auth:
+  type: bearer
+  credentials:
+    token: 33|vCDFvxIb9MkKfvfdNEw4vh99yXos0GMfciUjZN6y26e4047c
+order: 4000
